@@ -1,7 +1,7 @@
 
 <!-- PREMIUM HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=SAKTHIMURUGAN%20A&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Innovator%20%7C%20Problem%20Solver&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=220&section=header&text=SAKTHI%20MURUGAN%20A&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Innovator%20%7C%20Problem%20Solver&descAlignY=58&descSize=16" width="100%"/>
 </p>
 
 <!-- TYPING ANIMATION -->
