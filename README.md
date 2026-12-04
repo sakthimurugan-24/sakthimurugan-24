@@ -115,12 +115,18 @@ React.js | Node.js | Express.js | MongoDB | Tailwind CSS | JWT | REST API
 **Status:** Prototype — AI model integration pending.
 
 
+
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sakthimurugan-24&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakthimurugan-24&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakthimurugan-24&theme=tokyonight" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakthimurugan-24&theme=tokyonight" alt="Top Languages"/>
 </p>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakthimurugan-24&theme=tokyonight" alt="Profile Details"/>
+</p>
+
 
 ## 🔥 GitHub Streak
 
