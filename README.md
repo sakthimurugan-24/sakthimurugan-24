@@ -134,6 +134,15 @@ React.js | Node.js | Express.js | MongoDB | Tailwind CSS | JWT | REST API
   <img src="https://streak-stats.demolab.com?user=sakthimurugan-24&theme=tokyonight&hide_border=true"/>
 </p>
 
+
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/sakthimurugan_24_/">
+    <img src="https://leetcard.jacoblin.cool/sakthimurugan_24_?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
+  </a>
+</p>
+
 ## 📈 Contribution Activity
 
 <p align="center">
@@ -162,9 +171,16 @@ public class Developer {
 
 ---
 
+
 ## 🤝 Connect With Me
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/a-sakthi-murugan-569508331/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/sakthimurugan_24_/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
   <a href="https://github.com/sakthimurugan-24">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
