@@ -75,23 +75,45 @@ A software engineering project focused on screen relay functionality.
 - Software development and testing
 - Currently undergoing final verification
 
-### 🤖 AI-Based UGC Compliance Verification System
 
-An intelligent system designed to automate institutional compliance verification using Artificial Intelligence and Natural Language Processing.
+### 🍽️ AI-Based Food Waste Prediction and Redistribution Platform
+
+An AI-driven platform designed to predict food waste and facilitate the redistribution of surplus food to reduce wastage and address food insecurity.
+
+**Project Objectives:**
+
+- Predict potential food waste using Artificial Intelligence.
+- Support efficient redistribution of surplus food.
+- Promote sustainable food resource management.
+- Reduce food wastage through data-driven decision-making.
+- Address real-world social and environmental challenges.
+
+**Domain:** Artificial Intelligence | Sustainability | Social Impact
+
+**Team:** 2 Members
+
+
+
+### 🛡️ DeepShield AI — Deepfake Detection Platform
+
+A full-stack media verification prototype designed to identify potentially manipulated digital media and promote digital trust and online safety.
+
+**Key Features:**
+
+- Media file upload and analysis workflow
+- Deepfake risk classification
+- Confidence score visualization
+- Secure JWT-based authentication
+- User-specific analysis history
+- MongoDB-based report management
+- Interactive analytics interface
 
 **Technology Stack:**
 
-React.js | Spring Boot | Python | Flask | MySQL | Docker | NLP
+React.js | Node.js | Express.js | MongoDB | Tailwind CSS | JWT | REST API
 
-### 👨‍💼 Employee Management System
+**Status:** Prototype — AI model integration pending.
 
-A backend application for managing employee records using REST APIs and database integration.
-
-**Technology Stack:**
-
-Java | Spring Boot | MySQL | Oracle | Postman
-
----
 
 ## 📊 GitHub Analytics
 
